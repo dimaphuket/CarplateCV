@@ -25,4 +25,4 @@ This repository contains an educational project for car license plate detection 
 - Data and code are provided "as is".
 
 ## Author
-- Your Name (replace with your own)
+- Dmytro Ilchenko
